@@ -1,0 +1,401 @@
+﻿id_cliente,frequenza_richieste,importo_medio_speso,giorni_ultima_richiesta,categoria_preferita
+1,4,25.75,70,Assistenza
+2,8,52.09,26,Bollette
+3,19,117.04,7,Bollette
+4,7,73.51,154,Bollette
+5,18,65.73,166,Soddisfazione cliente
+6,8,123.32,71,Bollette
+7,6,180.57,87,Benvenuto
+8,5,69.52,86,Bollette
+9,3,107.38,91,Benvenuto
+10,20,80.84,11,Soddisfazione cliente
+11,18,48.71,96,Bollette
+12,18,87.43,160,Benvenuto
+13,19,64.23,17,Bollette
+14,8,197.81,20,Assistenza
+15,4,107.43,116,Benvenuto
+16,6,105.14,53,Benvenuto
+17,3,160.1,43,Assistenza
+18,6,126.32,69,Assistenza
+19,11,213.86,14,Assistenza
+20,2,205.16,102,Benvenuto
+21,3,68.53,145,Benvenuto
+22,7,170.75,101,Soddisfazione cliente
+23,5,80.92,63,Benvenuto
+24,19,118.54,149,Soddisfazione cliente
+25,12,70.44,35,Soddisfazione cliente
+26,3,193.83,28,Assistenza
+27,6,202.18,108,Bollette
+28,13,107.77,119,Benvenuto
+29,18,217.98,2,Bollette
+30,18,192.7,164,Benvenuto
+31,4,87.51,40,Soddisfazione cliente
+32,1,239.38,67,Assistenza
+33,17,229.9,160,Benvenuto
+34,17,160.06,39,Benvenuto
+35,6,144.06,135,Bollette
+36,20,94.56,4,Bollette
+37,12,222.11,78,Assistenza
+38,2,75.4,145,Bollette
+39,3,188.34,17,Assistenza
+40,5,171.74,140,Assistenza
+41,9,141.36,155,Soddisfazione cliente
+42,7,233.65,176,Assistenza
+43,10,111.77,171,Benvenuto
+44,15,226.91,115,Bollette
+45,8,71.68,86,Bollette
+46,19,147.4,150,Assistenza
+47,1,36.33,161,Bollette
+48,8,35.5,8,Benvenuto
+49,3,138.26,71,Soddisfazione cliente
+50,7,144.02,146,Soddisfazione cliente
+51,8,200.46,104,Assistenza
+52,4,42.29,110,Benvenuto
+53,14,114.55,13,Bollette
+54,2,112.6,86,Bollette
+55,8,64.07,137,Soddisfazione cliente
+56,5,117.03,71,Soddisfazione cliente
+57,8,221.13,19,Soddisfazione cliente
+58,18,42.52,166,Bollette
+59,3,233.06,60,Assistenza
+60,14,131.7,54,Soddisfazione cliente
+61,2,57.87,0,Soddisfazione cliente
+62,9,233.1,116,Benvenuto
+63,14,180.22,142,Soddisfazione cliente
+64,5,63.68,55,Bollette
+65,19,189.22,15,Benvenuto
+66,2,31.53,122,Assistenza
+67,2,240.98,20,Assistenza
+68,3,156.86,172,Assistenza
+69,13,47.57,145,Assistenza
+70,19,156.74,158,Bollette
+71,14,171.2,144,Benvenuto
+72,9,66.98,80,Assistenza
+73,9,111.03,171,Benvenuto
+74,15,92.72,18,Bollette
+75,15,162.87,144,Bollette
+76,3,143.66,129,Benvenuto
+77,5,234.65,17,Assistenza
+78,12,85.55,112,Benvenuto
+79,20,246.29,167,Bollette
+80,18,88.86,169,Bollette
+81,5,80.83,27,Assistenza
+82,9,84.8,53,Benvenuto
+83,7,178.12,67,Soddisfazione cliente
+84,9,228.23,13,Bollette
+85,14,210.75,11,Bollette
+86,11,197.36,163,Benvenuto
+87,6,190.48,141,Soddisfazione cliente
+88,18,22.22,19,Assistenza
+89,18,28.29,94,Assistenza
+90,14,49.31,78,Benvenuto
+91,2,226.75,53,Assistenza
+92,4,101.35,143,Soddisfazione cliente
+93,20,192.38,60,Assistenza
+94,6,222.73,6,Assistenza
+95,11,199.95,105,Assistenza
+96,9,56.62,179,Bollette
+97,13,220.6,120,Assistenza
+98,7,207.81,117,Benvenuto
+99,10,208.72,58,Assistenza
+100,1,171.81,102,Benvenuto
+101,9,218.8,71,Benvenuto
+102,17,111.93,137,Benvenuto
+103,1,46.53,66,Assistenza
+104,19,241.38,67,Bollette
+105,4,157.21,88,Benvenuto
+106,14,159.43,130,Bollette
+107,13,226.89,48,Benvenuto
+108,2,183.02,0,Assistenza
+109,12,119.2,170,Benvenuto
+110,20,92.2,31,Benvenuto
+111,17,91.14,104,Benvenuto
+112,13,180.36,141,Assistenza
+113,7,116.7,97,Assistenza
+114,20,150.89,103,Bollette
+115,10,85.99,110,Benvenuto
+116,15,121.61,172,Assistenza
+117,17,128.83,43,Bollette
+118,10,138.55,162,Benvenuto
+119,3,208.24,60,Benvenuto
+120,8,205.51,37,Bollette
+121,2,76.31,121,Bollette
+122,15,115.32,161,Assistenza
+123,13,133.71,62,Assistenza
+124,1,225.31,27,Soddisfazione cliente
+125,8,60.45,178,Soddisfazione cliente
+126,2,148.2,31,Soddisfazione cliente
+127,5,204.33,170,Benvenuto
+128,15,160.91,129,Soddisfazione cliente
+129,18,122.56,40,Soddisfazione cliente
+130,15,79.61,63,Benvenuto
+131,17,131.46,61,Benvenuto
+132,15,37.82,73,Assistenza
+133,9,97.24,138,Bollette
+134,5,54.69,98,Assistenza
+135,7,34.77,104,Benvenuto
+136,18,127.16,15,Assistenza
+137,14,109.58,149,Bollette
+138,19,107.49,1,Benvenuto
+139,10,193.3,107,Assistenza
+140,16,70.47,111,Soddisfazione cliente
+141,1,109.44,171,Soddisfazione cliente
+142,6,213.32,32,Bollette
+143,13,156.14,169,Bollette
+144,3,167.83,34,Soddisfazione cliente
+145,6,31.57,97,Benvenuto
+146,7,124.58,86,Soddisfazione cliente
+147,9,192.96,107,Benvenuto
+148,3,128.17,138,Bollette
+149,12,71.57,17,Bollette
+150,1,238.41,51,Bollette
+151,20,55.05,32,Soddisfazione cliente
+152,4,149.71,55,Soddisfazione cliente
+153,9,196.39,42,Bollette
+154,6,241.89,27,Bollette
+155,10,152.43,96,Soddisfazione cliente
+156,7,37.48,176,Assistenza
+157,4,180.35,77,Bollette
+158,19,200.01,88,Soddisfazione cliente
+159,12,35.86,165,Benvenuto
+160,1,215.4,125,Bollette
+161,14,240.98,162,Soddisfazione cliente
+162,5,120.16,133,Benvenuto
+163,20,205.89,137,Soddisfazione cliente
+164,15,120.18,151,Benvenuto
+165,11,215.89,22,Benvenuto
+166,15,76.09,118,Soddisfazione cliente
+167,11,26.6,83,Assistenza
+168,16,68.79,66,Benvenuto
+169,9,222.47,179,Benvenuto
+170,18,22.33,48,Bollette
+171,8,185.62,125,Assistenza
+172,16,168.56,125,Soddisfazione cliente
+173,1,41.4,56,Soddisfazione cliente
+174,8,90.43,148,Benvenuto
+175,16,147.3,88,Soddisfazione cliente
+176,18,96.08,179,Soddisfazione cliente
+177,9,90.52,59,Bollette
+178,7,92.58,137,Assistenza
+179,7,69.77,123,Benvenuto
+180,19,244.62,134,Benvenuto
+181,4,211.5,75,Assistenza
+182,12,61.27,3,Assistenza
+183,9,30.47,13,Benvenuto
+184,5,166.71,125,Bollette
+185,1,152.03,120,Soddisfazione cliente
+186,15,98.36,13,Benvenuto
+187,16,46.24,16,Soddisfazione cliente
+188,16,37.04,161,Bollette
+189,5,54.32,144,Benvenuto
+190,3,248.6,30,Soddisfazione cliente
+191,20,157.11,158,Assistenza
+192,17,107.49,113,Benvenuto
+193,19,247.71,78,Bollette
+194,20,240.83,25,Assistenza
+195,7,80.87,20,Assistenza
+196,8,59.98,19,Assistenza
+197,1,113.96,176,Soddisfazione cliente
+198,10,27.51,73,Benvenuto
+199,15,36.37,59,Benvenuto
+200,19,172.07,50,Soddisfazione cliente
+201,4,145.25,165,Assistenza
+202,9,210.13,18,Bollette
+203,6,202.3,152,Benvenuto
+204,15,48.6,176,Benvenuto
+205,13,236.82,128,Soddisfazione cliente
+206,15,38.5,10,Soddisfazione cliente
+207,11,158.85,6,Bollette
+208,8,241.24,147,Bollette
+209,9,152.54,44,Soddisfazione cliente
+210,17,169.85,71,Assistenza
+211,19,120.25,125,Bollette
+212,16,100.03,85,Benvenuto
+213,4,217.28,84,Soddisfazione cliente
+214,16,86.29,102,Bollette
+215,15,40.25,64,Benvenuto
+216,4,243.14,103,Bollette
+217,18,126.25,13,Assistenza
+218,17,103.21,127,Soddisfazione cliente
+219,2,66.82,140,Assistenza
+220,10,120.77,178,Soddisfazione cliente
+221,4,26.64,161,Assistenza
+222,6,91.47,3,Soddisfazione cliente
+223,3,71.68,29,Soddisfazione cliente
+224,4,168.97,39,Soddisfazione cliente
+225,10,137.04,69,Soddisfazione cliente
+226,16,245.46,62,Soddisfazione cliente
+227,18,53.27,48,Assistenza
+228,3,83.54,106,Benvenuto
+229,17,81.45,0,Benvenuto
+230,10,212.62,148,Soddisfazione cliente
+231,5,122.71,123,Benvenuto
+232,11,146.94,139,Soddisfazione cliente
+233,15,234.56,48,Assistenza
+234,19,108.08,105,Bollette
+235,11,191.28,180,Soddisfazione cliente
+236,13,247.34,166,Assistenza
+237,16,241.91,32,Benvenuto
+238,4,221.06,112,Bollette
+239,17,229.4,3,Assistenza
+240,14,220.31,39,Bollette
+241,16,199.75,67,Benvenuto
+242,20,179.32,166,Bollette
+243,11,216.04,136,Soddisfazione cliente
+244,11,164.16,124,Bollette
+245,20,35.74,161,Benvenuto
+246,8,191.76,111,Bollette
+247,4,122.05,177,Benvenuto
+248,1,30.58,14,Benvenuto
+249,12,106.21,37,Assistenza
+250,17,114.77,174,Assistenza
+251,6,60.27,156,Soddisfazione cliente
+252,20,177.12,127,Assistenza
+253,8,126.06,65,Soddisfazione cliente
+254,9,173.37,119,Benvenuto
+255,18,56.33,113,Benvenuto
+256,19,88.81,108,Benvenuto
+257,15,214.42,50,Soddisfazione cliente
+258,16,44.53,97,Benvenuto
+259,19,88.05,179,Benvenuto
+260,1,244.93,168,Soddisfazione cliente
+261,9,21.86,175,Bollette
+262,20,191.39,73,Assistenza
+263,20,204.44,56,Assistenza
+264,20,77.64,168,Assistenza
+265,4,227.78,165,Bollette
+266,10,201.38,8,Benvenuto
+267,5,40.73,75,Benvenuto
+268,14,60.4,33,Benvenuto
+269,17,135.41,69,Assistenza
+270,9,230.23,123,Benvenuto
+271,11,204.97,119,Bollette
+272,5,193.45,57,Soddisfazione cliente
+273,18,104.13,101,Bollette
+274,9,143.41,116,Benvenuto
+275,9,154.45,163,Benvenuto
+276,4,175.21,120,Bollette
+277,20,223.37,143,Benvenuto
+278,20,70.91,16,Soddisfazione cliente
+279,10,169.33,29,Assistenza
+280,2,237.64,77,Soddisfazione cliente
+281,4,42.35,137,Assistenza
+282,13,124.34,171,Soddisfazione cliente
+283,19,190.72,39,Soddisfazione cliente
+284,4,211.75,157,Soddisfazione cliente
+285,9,27.52,94,Assistenza
+286,15,122.28,60,Benvenuto
+287,4,245.61,94,Benvenuto
+288,2,111.57,48,Bollette
+289,15,41.08,54,Bollette
+290,2,200.96,62,Assistenza
+291,19,67.2,141,Assistenza
+292,19,69.67,59,Benvenuto
+293,5,201.39,152,Bollette
+294,9,217.43,37,Assistenza
+295,18,77.65,44,Bollette
+296,1,50.31,91,Assistenza
+297,19,94.47,44,Benvenuto
+298,2,49.15,107,Bollette
+299,3,129.54,92,Bollette
+300,15,135.88,157,Bollette
+301,17,89.37,164,Bollette
+302,2,249.67,102,Soddisfazione cliente
+303,4,132.76,113,Bollette
+304,3,94.09,37,Bollette
+305,5,83.25,162,Benvenuto
+306,13,248.76,135,Benvenuto
+307,15,136.28,110,Bollette
+308,4,216.14,166,Assistenza
+309,14,123.86,58,Soddisfazione cliente
+310,11,210.31,102,Soddisfazione cliente
+311,4,91.89,80,Benvenuto
+312,12,239.33,175,Soddisfazione cliente
+313,3,40.98,21,Bollette
+314,14,42.21,95,Assistenza
+315,18,33.8,143,Benvenuto
+316,4,114.49,170,Soddisfazione cliente
+317,2,242.73,153,Benvenuto
+318,12,43.83,129,Assistenza
+319,5,171.05,57,Bollette
+320,12,214.44,94,Bollette
+321,9,152.04,109,Bollette
+322,20,233.69,177,Benvenuto
+323,1,61.5,179,Benvenuto
+324,11,100.74,46,Assistenza
+325,19,171.19,17,Assistenza
+326,1,41.1,135,Assistenza
+327,13,116.56,87,Assistenza
+328,12,91.68,83,Bollette
+329,2,55.78,158,Bollette
+330,3,82.58,169,Soddisfazione cliente
+331,16,159.63,106,Benvenuto
+332,7,193.64,29,Benvenuto
+333,14,45.5,173,Soddisfazione cliente
+334,17,173.44,11,Assistenza
+335,13,246.42,14,Bollette
+336,7,89.33,54,Assistenza
+337,9,86.57,30,Bollette
+338,16,191.81,44,Assistenza
+339,13,142.49,58,Benvenuto
+340,3,111.33,10,Soddisfazione cliente
+341,1,125.74,19,Benvenuto
+342,19,118.74,103,Soddisfazione cliente
+343,10,46.49,5,Benvenuto
+344,6,204.3,158,Soddisfazione cliente
+345,12,40.27,27,Assistenza
+346,14,155.44,134,Bollette
+347,13,220.22,86,Assistenza
+348,11,199.2,19,Bollette
+349,17,137.29,89,Benvenuto
+350,5,74.34,37,Benvenuto
+351,7,59.9,39,Bollette
+352,6,238.8,160,Soddisfazione cliente
+353,15,193.52,148,Soddisfazione cliente
+354,19,167.89,159,Benvenuto
+355,11,54.72,17,Soddisfazione cliente
+356,15,165.22,70,Bollette
+357,12,136.69,79,Soddisfazione cliente
+358,15,28.65,94,Benvenuto
+359,3,168.27,23,Soddisfazione cliente
+360,15,153.48,10,Soddisfazione cliente
+361,19,169.92,82,Soddisfazione cliente
+362,17,54.7,15,Soddisfazione cliente
+363,4,206.52,87,Bollette
+364,17,168.61,10,Assistenza
+365,15,247.93,134,Assistenza
+366,12,105.76,72,Soddisfazione cliente
+367,14,198.13,173,Bollette
+368,11,35.16,24,Soddisfazione cliente
+369,10,77.96,168,Assistenza
+370,11,38.75,169,Assistenza
+371,12,91.35,167,Soddisfazione cliente
+372,5,156.86,21,Benvenuto
+373,18,106.64,84,Assistenza
+374,17,41.49,171,Soddisfazione cliente
+375,17,103.22,92,Benvenuto
+376,6,238.77,87,Soddisfazione cliente
+377,7,72.1,35,Assistenza
+378,3,88.03,25,Bollette
+379,11,221.57,158,Assistenza
+380,20,106.65,41,Assistenza
+381,20,206.08,42,Soddisfazione cliente
+382,2,114.5,173,Assistenza
+383,15,160.44,114,Assistenza
+384,18,75.01,120,Assistenza
+385,12,176.01,146,Soddisfazione cliente
+386,15,196.97,97,Soddisfazione cliente
+387,6,207.88,154,Assistenza
+388,9,32.0,123,Benvenuto
+389,18,234.89,132,Bollette
+390,10,39.29,41,Benvenuto
+391,15,228.22,37,Soddisfazione cliente
+392,3,237.68,56,Soddisfazione cliente
+393,12,234.01,106,Bollette
+394,13,135.46,60,Soddisfazione cliente
+395,3,106.23,7,Benvenuto
+396,4,213.01,166,Benvenuto
+397,5,51.65,73,Soddisfazione cliente
+398,5,194.53,120,Soddisfazione cliente
+399,20,21.21,20,Bollette
+400,9,69.6,38,Soddisfazione cliente
