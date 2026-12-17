@@ -1,8 +1,10 @@
 
 import pandas as pd
-import os
 import random
-from datetime import date, timedelta
+import os
+
+# Cartella del progetto
+cartella = os.path.dirname(os.path.abspath(__file__))
 
 # Rendiamo i risultati riproducibili
 random.seed(42)
@@ -33,16 +35,17 @@ for i in range(1, numero_clienti + 1):
 # Creiamo una tabella
 df = pd.DataFrame(clienti)
 
-# Salviamo la tabella nella cartella del progetto
-percorso_output = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)),
-    "clienti_simulati.csv"
-)
+# Salviamo nella cartella del progetto
+percorso_output = os.path.join(cartella, "clienti_simulati.csv")
 
-df.to_csv(percorso_output, index=False, encoding="utf-8-sig")
+df.to_csv(
+    percorso_output,
+    index=False,
+    encoding="utf-8-sig"
+)
 
 print("Operazione completata!")
 print("Numero di clienti creati:", len(df))
-print("File creato: clienti_simulati.csv")
+print("File creato:", percorso_output)
 print()
 print(df.head())
