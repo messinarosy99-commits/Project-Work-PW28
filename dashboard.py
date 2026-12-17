@@ -20,111 +20,78 @@ st.set_page_config(
 st.markdown("""
 <style>
 .stApp {
-    background: linear-gradient(135deg, #080F1E, #101D32);
+    background: #0B1120;
     color: #E5EDF7;
 }
-
 [data-testid="stHeader"] {
     background: transparent;
 }
-
 [data-testid="stSidebar"] {
-    background: #101B2D;
-    border-right: 1px solid #294563;
+    background: #111C30;
+    border-right: 1px solid #263852;
 }
-
 [data-testid="stSidebar"] * {
     color: #DCE8F7;
 }
-
 h1, h2, h3 {
     color: #F4F8FF !important;
-    font-weight: 700;
 }
-
 p, label {
     color: #B8C7DA;
 }
-
 .block-container {
     padding-top: 2rem;
     padding-bottom: 3rem;
 }
-
 .metric-card {
-    background: linear-gradient(145deg, #1B3150, #14243B);
-    border: 1px solid #34709B;
-    border-radius: 16px;
-    padding: 24px;
-    min-height: 135px;
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.20);
+    background: linear-gradient(145deg, #192A43, #142238);
+    border: 1px solid #294563;
+    border-radius: 14px;
+    padding: 22px;
+    min-height: 125px;
 }
-
 .metric-label {
-    color: #AFC6DF;
+    color: #9FB4CE;
     font-size: 13px;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
-
 .metric-value {
     color: #38BDF8;
-    font-size: 32px;
-    font-weight: 800;
+    font-size: 30px;
+    font-weight: 700;
     margin-top: 12px;
 }
-
 .panel {
-    background: #14243B;
+    background: #142238;
     border: 1px solid #294563;
-    border-radius: 16px;
-    padding: 22px;
+    border-radius: 14px;
+    padding: 20px;
 }
-
 .header-box {
-    background: linear-gradient(110deg, #142C4A, #155078);
-    border: 1px solid #34709B;
-    border-radius: 18px;
-    padding: 30px;
+    background: linear-gradient(110deg, #172D4B, #153B59);
+    border: 1px solid #315574;
+    border-radius: 16px;
+    padding: 28px;
     margin-bottom: 25px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.20);
 }
-
 .header-subtitle {
-    color: #C1D9ED;
+    color: #B7D3E9;
     font-size: 14px;
 }
-
 .section-label {
     color: #38BDF8;
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 2px;
 }
-
 div[data-testid="stDataFrame"] {
-    border: 1px solid #34709B;
-    border-radius: 12px;
+    border: 1px solid #294563;
+    border-radius: 10px;
 }
-
 .stSelectbox > div > div {
     background-color: #172A43;
 }
-
-.stButton > button {
-    background: linear-gradient(90deg, #0284C7, #0EA5E9);
-    color: white;
-    border: none;
-    border-radius: 10px;
-    font-weight: 600;
-    padding: 10px 20px;
-}
-
-.stButton > button:hover {
-    background: linear-gradient(90deg, #0369A1, #0284C7);
-    border: 1px solid #7DD3FC;
-}
-
 hr {
     border-color: #294563;
 }
@@ -218,23 +185,7 @@ def crea_card(titolo, valore):
 # ==========================================
 
 if pagina == "🏠 Panoramica":
-    st.markdown("## Customer Analytics")
-
-    st.markdown("""
-    <div class="header-box">
-        <div class="section-label">PROJECT WORK PW 28</div>
-        <h2>Segmentazione automatica della clientela</h2>
-        <p class="header-subtitle">
-            Analisi dei comportamenti dei clienti attraverso tecniche di
-            Machine Learning non supervisionato e algoritmo K-Means.
-            L'obiettivo è individuare gruppi di clienti con caratteristiche
-            simili, per supportare strategie di assistenza e comunicazione
-            più mirate.
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
-
-    st.markdown("### Indicatori principali")
+    st.markdown("### Panoramica generale")
 
     c1, c2, c3, c4 = st.columns(4)
 
@@ -285,48 +236,6 @@ if pagina == "🏠 Panoramica":
 
     st.dataframe(medie, use_container_width=True)
     st.write("")
-    st.markdown("### Cosa ci dicono i dati?")
-
-    frequenza_media = df["frequenza_richieste"].mean()
-    spesa_media = df["importo_medio_speso"].mean()
-    giorni_medi = df["giorni_ultima_richiesta"].mean()
-
-    for gruppo, profilo in medie.iterrows():
-
-        frequenza = profilo["frequenza_richieste"]
-        spesa = profilo["importo_medio_speso"]
-        giorni = profilo["giorni_ultima_richiesta"]
-
-        if frequenza >= frequenza_media:
-            descrizione_frequenza = "frequenza di richieste elevata"
-        else:
-            descrizione_frequenza = "frequenza di richieste contenuta"
-
-        if spesa >= spesa_media:
-            descrizione_spesa = "spesa media superiore alla media generale"
-        else:
-            descrizione_spesa = "spesa media inferiore alla media generale"
-
-        if giorni <= giorni_medi:
-            descrizione_recenza = "contatto relativamente recente"
-        else:
-            descrizione_recenza = "assenza di contatti da più tempo"
-
-        st.markdown(
-            f"""
-            <div class="panel">
-                <h4>Gruppo {gruppo}</h4>
-                <p>
-                    Questo segmento presenta una
-                    <b>{descrizione_frequenza}</b>,
-                    una <b>{descrizione_spesa}</b>
-                    e una situazione caratterizzata da
-                    <b>{descrizione_recenza}</b>.
-                </p>
-            </div>
-            """,
-            unsafe_allow_html=True
-        )
     st.markdown("### Confronto della spesa media tra i gruppi")
 
     spesa_gruppi = df.groupby("gruppo")[
@@ -443,19 +352,11 @@ elif pagina == "👥 Segmenti clienti":
 # ==========================================
 
 elif pagina == "📋 Esplora dati":
-    st.markdown("## Esplorazione dei dati")
-
-    st.markdown("""
-    <div class="header-box">
-        <div class="section-label">DATA EXPLORATION</div>
-        <h2>Analisi e consultazione dei clienti</h2>
-        <p class="header-subtitle">
-            Esplora il database, seleziona i segmenti di interesse,
-            confronta le categorie di servizio e scarica i dati filtrati
-            in formato CSV.
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
+    st.markdown("### Esplorazione del database")
+    st.write(
+        "Consulta i dati simulati e filtra i clienti "
+        "in base al gruppo e alla categoria di servizio."
+    )
 
     st.markdown("#### Filtra i clienti")
 
@@ -482,19 +383,7 @@ elif pagina == "📋 Esplora dati":
         (df["categoria_preferita"].isin(filtro_categoria))
     ]
 
-    st.write("")
-    st.markdown("#### Riepilogo della selezione")
-
-    totale_filtrati = len(dati_filtrati)
-    percentuale = (totale_filtrati / len(df) * 100) if len(df) > 0 else 0
-
-    k1, k2 = st.columns(2)
-
-    with k1:
-        crea_card("Clienti visualizzati", str(totale_filtrati))
-
-    with k2:
-        crea_card("Percentuale del database", f"{percentuale:.1f}%")
+    st.metric("Clienti visualizzati", len(dati_filtrati))
     st.markdown("#### Distribuzione per categoria")
 
     conteggio_categorie = dati_filtrati[
@@ -518,21 +407,8 @@ elif pagina == "📋 Esplora dati":
     )
 
 if pagina == "📊 Qualità della segmentazione":
-    st.markdown("## Qualità della segmentazione")
-
-    st.markdown("""
-    <div class="header-box">
-        <div class="section-label">MODEL EVALUATION</div>
-        <h2>Valutazione del modello K-Means</h2>
-        <p class="header-subtitle">
-            In questa sezione vengono confrontate diverse configurazioni
-            del modello, utilizzando gli indicatori di inerzia e Silhouette
-            per individuare una segmentazione equilibrata e interpretabile.
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
-
-    st.markdown("### Confronto degli indicatori")
+    st.markdown("### Qualità della segmentazione")
+    st.write("Confronto tra diversi numeri di gruppi per valutare il modello K-Means.")
 
     percorso_confronto = os.path.join(
         os.path.dirname(os.path.abspath(__file__)),
@@ -558,28 +434,6 @@ if pagina == "📊 Qualità della segmentazione":
         "Il modello a 5 gruppi raggiunge 0,289, ma la differenza è contenuta. "
         "Quattro gruppi offrono una segmentazione più semplice da interpretare."
     )
-    st.write("")
-
-    col1, col2 = st.columns(2)
-
-    with col1:
-        st.markdown('<div class="panel">', unsafe_allow_html=True)
-        st.markdown("#### Che cos'è l'inerzia?")
-        st.write(
-            "Misura quanto i clienti sono vicini al centro del proprio "
-            "gruppo. Valori più bassi indicano gruppi più compatti."
-        )
-        st.markdown('</div>', unsafe_allow_html=True)
-
-    with col2:
-        st.markdown('<div class="panel">', unsafe_allow_html=True)
-        st.markdown("#### Che cos'è la Silhouette?")
-        st.write(
-            "Misura quanto i clienti sono simili ai membri del proprio "
-            "gruppo e diversi da quelli degli altri gruppi. "
-            "Valori più vicini a 1 indicano una migliore separazione."
-        )
-        st.markdown('</div>', unsafe_allow_html=True)
 # ==========================================
 elif pagina == "🧑‍💻 Nuovo cliente":
 
@@ -665,24 +519,20 @@ elif pagina == "🧑‍💻 Nuovo cliente":
         nuovo_df = pd.DataFrame([nuovo_record])
         nuovo_df = nuovo_df.reindex(columns=df.columns)
 
-        percorso_nuovi = os.path.join(
-            os.path.dirname(os.path.abspath(__file__)),
-            "nuovi_clienti.csv"
-        )
+        df = pd.concat([df, nuovo_df], ignore_index=True)
+        df = pd.concat([df, nuovo_df], ignore_index=True)
 
-        if os.path.exists(percorso_nuovi):
-            archivio_nuovi = pd.read_csv(percorso_nuovi)
-            archivio_nuovi = pd.concat([archivio_nuovi, nuovo_df], ignore_index=True)
-        else:
-            archivio_nuovi = nuovo_df.copy()
-
-        archivio_nuovi.to_csv(
-            percorso_nuovi,
+        df.to_csv(
+            os.path.join(
+                os.path.dirname(os.path.abspath(__file__)),
+                "clienti_segmentati.csv"
+            ),
             index=False,
             encoding="utf-8-sig"
         )
 
         st.success("Nuovo cliente salvato correttamente!")
+# PIEDE PAGINA
 # ==========================================
 
 st.divider()
