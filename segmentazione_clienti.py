@@ -1,19 +1,17 @@
+
 import pandas as pd
+import os
+import joblib
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
-import os
 
+# Cartella in cui si trova questo script
 cartella = os.path.dirname(os.path.abspath(__file__))
 
-percorso_iniziali = os.path.join(cartella, "clienti_simulati.csv")
-percorso_nuovi = os.path.join(cartella, "nuovi_clienti.csv")
+# Lettura del dataset iniziale
+df = pd.read_csv(os.path.join(cartella, "clienti_simulati.csv"))
 
-df = pd.read_csv(percorso_iniziali)
-
-if os.path.exists(percorso_nuovi):
-    nuovi = pd.read_csv(percorso_nuovi)
-    df = pd.concat([df, nuovi], ignore_index=True)
 caratteristiche = [
     "frequenza_richieste",
     "importo_medio_speso",
@@ -26,11 +24,10 @@ X = df[caratteristiche]
 scaler = StandardScaler()
 X_scalato = scaler.fit_transform(X)
 
-# CONFRONTO TRA DIVERSI NUMERI DI GRUPPI
+# Confronto tra diversi numeri di gruppi
 risultati = []
 
 for k in range(2, 6):
-
     modello_prova = KMeans(
         n_clusters=k,
         random_state=42,
@@ -49,8 +46,9 @@ for k in range(2, 6):
     })
 
 tabella = pd.DataFrame(risultati)
+
 tabella.to_csv(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "confronto_modelli.csv"),
+    os.path.join(cartella, "confronto_modelli.csv"),
     index=False,
     encoding="utf-8-sig"
 )
@@ -58,7 +56,7 @@ tabella.to_csv(
 print("\nCONFRONTO DEI MODELLI")
 print(tabella.to_string(index=False))
 
-# MODELLO FINALE CON 4 GRUPPI
+# Modello finale con 4 gruppi
 modello = KMeans(
     n_clusters=4,
     random_state=42,
@@ -66,26 +64,19 @@ modello = KMeans(
 )
 
 df["gruppo"] = modello.fit_predict(X_scalato)
-import joblib
 
-cartella_progetto = os.path.dirname(os.path.abspath(__file__))
+# Salvataggio del modello e dello scaler
+joblib.dump(modello, os.path.join(cartella, "modello_kmeans.pkl"))
+joblib.dump(scaler, os.path.join(cartella, "scaler.pkl"))
 
-joblib.dump(modello, os.path.join(cartella_progetto, "modello_kmeans.pkl"))
-joblib.dump(scaler, os.path.join(cartella_progetto, "scaler.pkl"))
 silhouette_finale = silhouette_score(
     X_scalato,
     df["gruppo"]
 )
 
-# Salvataggio dei risultati
-percorso_output = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)),
-    "clienti_segmentati.csv"
-)
-
-
+# Salvataggio del dataset segmentato
 df.to_csv(
-    percorso_output,
+    os.path.join(cartella, "clienti_segmentati.csv"),
     index=False,
     encoding="utf-8-sig"
 )
